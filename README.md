@@ -42,7 +42,7 @@ Business data analysis
 
 Below is a screenshot of the interactive dashboard created as part of my Excel practice project.
 
-![Excel Dashboard]()
+![Excel Dashboard](https://github.com/simrangupta2000/Excel_Practice_dashboard/blob/main/Excel_prep_dashboard.png)
 Creating interactive dashboards in Excel
 
 Converting raw datasets into meaningful insights
